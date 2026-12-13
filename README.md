@@ -4,6 +4,8 @@
 
 An end-to-end Machine Learning and HR Analytics application that predicts employee attrition risk using a Scikit-Learn classification pipeline, serialized with `joblib`, and deployed with an interactive **Streamlit** web interface.
 
+**Live Deployed App:** https://employee-attrition-prediction-kldtvjk7t3f7gmwqndkjcz.streamlit.app/
+
 ---
 
 ## Project Structure
@@ -71,6 +73,9 @@ streamlit run app.py
 ### Sample Demo Predictions
 - **Low-Risk Profile** (`Age 38, Product Manager, $115,000, 10 yrs, Overtime=No, Satisfaction=5, WLB=4`): **14.8%** Attrition Probability (**Low Risk / Stay**)
 - **High-Risk Profile** (`Age 26, Sales Executive, $44,000, 2 yrs, Overtime=Yes, Satisfaction=1, WLB=1`): **96.0%** Attrition Probability (**High Risk / Leave**)
+
+![Low-Risk Prediction Demo](screenshots/low_risk_demo.png)
+![High-Risk Prediction Demo](screenshots/high_risk_demo.png)
 
 ---
 
