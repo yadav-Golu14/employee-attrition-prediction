@@ -1,0 +1,68 @@
+{
+  "selected_model": "Random Forest",
+  "dataset_rows": 1000,
+  "attrition_rate": 0.215,
+  "metrics": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.8,
+      "Precision": 0.5306,
+      "Recall": 0.6047,
+      "F1-Score": 0.5652,
+      "ROC-AUC": 0.8178,
+      "CV F1 (5-fold)": 0.5806
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.735,
+      "Precision": 0.4306,
+      "Recall": 0.7209,
+      "F1-Score": 0.5391,
+      "ROC-AUC": 0.8267,
+      "CV F1 (5-fold)": 0.5809
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.72,
+      "Precision": 0.4085,
+      "Recall": 0.6744,
+      "F1-Score": 0.5088,
+      "ROC-AUC": 0.7523,
+      "CV F1 (5-fold)": 0.5244
+    }
+  ],
+  "top_features": [
+    {
+      "Feature": "experience",
+      "Importance": 0.17103101964987608
+    },
+    {
+      "Feature": "salary",
+      "Importance": 0.15666816683939558
+    },
+    {
+      "Feature": "age",
+      "Importance": 0.1532480113654496
+    },
+    {
+      "Feature": "satisfaction",
+      "Importance": 0.14578229605525794
+    },
+    {
+      "Feature": "overtime_Yes",
+      "Importance": 0.13506699468125682
+    },
+    {
+      "Feature": "overtime_No",
+      "Importance": 0.10112639359158726
+    },
+    {
+      "Feature": "work_life_balance",
+      "Importance": 0.06920758798571264
+    },
+    {
+      "Feature": "job_role_Product Manager",
+      "Importance": 0.014177639175382131
+    }
+  ]
+}
